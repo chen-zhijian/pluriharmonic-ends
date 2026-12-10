@@ -1,0 +1,628 @@
+\documentclass[11pt]{amsart}
+\usepackage[hmargin=1.1in,vmargin=0.92in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,amsmath}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=green!35!black,urlcolor=blue!55!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ddc}{dd^c}
+\DeclareMathOperator{\PH}{PH}
+\title[Pluriharmonic functions and the ends of complex surfaces]{Pluriharmonic functions and the ends of complex surfaces}
+\author[Zhijian Chen]{Zhijian Chen}
+\address{Institute of Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing 100190, China}
+\email{chenzhijian@amss.ac.cn}
+\hypersetup{pdfauthor={Zhijian Chen}}
+\date{}
+\subjclass[2020]{Primary 32U10; Secondary 32E05, 32J15}
+\keywords{Weakly complete surface, Levi-flat boundary, pluriharmonic function, end}
+\begin{document}
+\begin{abstract}
+Let $X$ be a complex surface exhausted by domains with smooth Levi-flat boundary.
+In the absence of a local holomorphic family of compact curves, $X$ has at most two ends.
+With two ends it admits a proper pluriharmonic function onto an interval.
+With one end such a function exists outside a compact domain, and every global pluriharmonic function is constant.
+The fibers are connected, and every plurisubharmonic function on the domain of the map is either identically $-\infty$ or a finite convex function of it.
+\end{abstract}
+\maketitle
+\raggedbottom
+
+\section{Introduction}
+Grauert's examples of pseudoconvex manifolds \cite{Grauert} led to the study of
+complex surfaces whose compact level hypersurfaces are foliated by dense complex
+curves. One model is the complement of the zero section in a nontorsion flat
+line bundle on an elliptic curve. The logarithm of the flat fiber norm is
+pluriharmonic. Its compact levels have dense complex leaves, on which the
+maximum principle determines holomorphic and plurisubharmonic functions.
+For an embedded curve of Ueda's class $(\beta'')$, a local defining function
+with unitary multiplicative monodromy gives the same construction on a
+punctured neighborhood. Ueda showed that \emph{every} plurisubharmonic function
+near one of these levels is constant along it \cite[\S5, no.~2]{Ueda}.
+
+We ask when the boundaries of relatively compact domains in a connected
+noncompact complex surface $X$ determine a single pluriharmonic function at
+infinity. The answer depends on the number of ends of $X$. An end is represented
+by nested non-relatively-compact components $E_j$ of $X\setminus K_j$, where
+$K_j\subset K_{j+1}^{\circ}$ is a compact exhaustion. Different exhaustions
+give the same ends by passage to cofinal subsequences.
+
+We use two hypotheses on $X$.
+\begin{enumerate}
+\item[(i)] Every compact subset is contained in a connected relatively compact domain
+with smooth Levi-flat boundary.
+\item[(ii)] No connected open subset of $X$ admits a proper holomorphic submersion
+onto a disc with connected one-dimensional fibers.
+\end{enumerate}
+Here a smooth real hypersurface $S$ is Levi-flat if $TS\cap JTS$ is integrable.
+Its integral surfaces are Riemann surfaces and form its Levi foliation. By a
+collar of a boundary component we mean a smooth product neighborhood of that
+component with an interval, or a half-interval on one side. Hypothesis (i)
+imposes no condition on a defining function away from the boundary. The
+submersion excluded by (ii) is a holomorphic family of smooth compact connected
+curves. Properness refers to the map from its entire open domain onto the disc.
+We write $\PH(M)$ for the real vector space of pluriharmonic functions on $M$,
+that is, real-valued functions which are locally real parts of holomorphic functions.
+
+\begin{theorem}\label{th:main}
+Suppose $X$ satisfies \textup{(i)} and \textup{(ii)}. Then $X$ has one or two ends.
+\begin{enumerate}
+\item If $X$ has two ends, there is a proper pluriharmonic surjection $h:X\to I$
+onto an open interval $I\subset\R$. In particular $X$ admits a real-analytic
+plurisubharmonic exhaustion.
+\item If $X$ has one end, $\PH(X)=\R$. There is a smoothly bounded domain
+$U\Subset X$ and a proper pluriharmonic surjection
+$h:X\setminus\overline U\to I$ onto an open interval.
+\end{enumerate}
+In both cases every fiber of $h$ is connected. Its regular fibers are Levi-flat
+with dense Levi leaves. On the domain $M$ of $h$, the plurisubharmonic
+functions other than the constant $-\infty$ are exactly
+\[
+             \{\,\lambda\circ h:\lambda:I\longrightarrow\R
+                     \text{ is convex}\,\}.
+\]
+In particular, $\PH(M)=\R+\R h$.
+\end{theorem}
+
+The interval in Theorem~\ref{th:main} is the image of $h$, with its usual
+topology. Properness means that $h^{-1}([c,d])$ is compact for every closed
+subinterval $[c,d]\subset I$. Its endpoints can both be finite.
+
+By a plurisubharmonic (psh) exhaustion we mean a psh function $\rho$ with
+$\{\rho<c\}\Subset X$ for every $c\in\R$. A surface admitting a smooth psh
+exhaustion is weakly $1$-complete.
+\begin{corollary}\label{cor:weak}
+Let $X$ be a connected smooth complex surface with a psh exhaustion. If $X$ is
+not holomorphically convex, it satisfies the conclusions of Theorem~\ref{th:main}.
+\end{corollary}
+\begin{proof}
+We use the two alternatives in the proof of Chen and Xiao
+\cite[\S5.1, proof of Theorem~5.1]{CX}. In Case~2, $X$ is an increasing
+union of $1$-convex open sets, each admitting a smooth exhaustion strictly
+plurisubharmonic outside a compact set. An increasing union of this kind which admits
+a psh exhaustion is holomorphically convex \cite[Proposition~4.3]{Vij}.
+Thus Case~1 applies. Fix a compact $Q\subset X$. The end of Case~1 provides
+a compact $K_0$, a connected compact neighborhood $H$ of $Q\cup K_0$, a
+relatively compact domain $V$ containing $H$, and a negative psh function $u$ on $V$.
+The function $u$ is pluriharmonic on $V\setminus K_0$ and tends to zero
+uniformly at $\partial V$. Choose a regular value $s$ of $u|_{V\setminus K_0}$
+with $\sup_H u<s<0$. The component $D$ of $\{u<s\}$ containing $H$ has
+closure in $V$, by the boundary limit. Each point of $\partial D$ lies
+outside $H$ and is a regular point of $\{u=s\}$. Near such a point $u-s$
+defines the boundary, since the local negative side is connected and
+intersects $D$. Thus $D$ contains $Q$ and has smooth Levi-flat boundary,
+as required in \textup{(i)}.
+
+Chen and Xiao's theorem also gives a smooth psh exhaustion. If the submersion in (ii)
+existed, its fibers would form an uncountable family of disjoint compact connected
+curves. The smooth psh exhaustion makes $X$ pseudoconvex in Nishino's sense,
+by taking an increasing sequence of regular sublevels. In the presence of
+this family of curves, Proposition~9 and Theorem~II of \cite{Nis} give a
+nonconstant holomorphic function on $X$. Ohsawa proved that
+a weakly $1$-complete smooth surface carrying such a function is holomorphically
+convex \cite[Proposition~1.4]{Ohs}.
+\end{proof}
+
+Mongodi, S{\l}odkowski and Tomassini classified complex surfaces with a
+real-analytic psh exhaustion $\alpha$ \cite[Structure Theorem]{MST}. Such a
+surface is a modification of a Stein surface, is proper over an open complex
+curve, or is of Grauert type. In the last case the regular levels are
+Levi-flat with dense leaves on each connected component. If the critical set
+of $\alpha$ has real dimension at most two, they construct a pluriharmonic
+coordinate on the complement of its compact minimum curve. If the critical
+set has real dimension three, they construct a coordinate on a holomorphic
+double cover. In both cases their theorem gives factorization of all psh
+functions on the domain of that coordinate. Their subsequent paper proves
+connectedness of its fibers, the upper bound of two on the number of ends,
+and gives an example requiring the cover
+\cite[Theorems~3.1 and~4.1, Corollary~3.9]{MST2}.
+Mongodi and S{\l}odkowski also obtained a trichotomy for domains with a
+continuous psh exhaustion in an ambient surface having a real-analytic psh
+exhaustion \cite[Theorem~1.1]{MS}. Brunella's example shows that smooth weak
+completeness need not provide a real-analytic exhaustion
+\cite{Brunella,MST}.
+
+For connected complete K\"ahler manifolds with a continuous psh exhaustion,
+the theorem on three filtered ends gives a proper holomorphic map onto a
+Riemann surface if there are at least three ordinary ends
+\cite[Introduction]{NR}. A regular fiber of such a map on a surface gives a
+family as in (ii), after restricting the base to a small disc and taking one
+component. Koike obtains real-analytic Levi-flat hypersurfaces and a
+holomorphic foliation from a different source, a numerical-dimension-one
+class with two distinct smooth semipositive representatives on a compact
+K\"ahler manifold \cite{Koike}.
+
+Theorem~\ref{th:main} constructs the coordinate directly on $X$ when it has
+two ends, and on the complement of a compact domain when it has one.
+The construction starts on a relatively compact domain with two Levi-flat
+boundary components. Its harmonic function with boundary values zero and
+one is pluriharmonic. Near one boundary component its levels have dense
+Levi leaves. It follows that every pluriharmonic function on the domain
+is affine in this Dirichlet solution. We use this to normalize the
+solutions on successive domains so that they agree on their overlaps.
+For normal surfaces we use the descent of local
+pluriharmonic primitives in \cite[Lemma~5.3]{CX} to carry the coordinate
+through the singular points (Corollary~\ref{cor:normal}).
+
+\section{Compact levels and the Dirichlet problem}
+
+\begin{lemma}\label{lem:period}
+Assume \textup{(ii)}. Let $S$ be a compact connected hypersurface with a
+pluriharmonic defining function $r$ on a neighborhood. Every Levi leaf is dense
+in $S$. On a sufficiently small collar of $S$, each continuous psh function
+is constant on the individual level hypersurfaces. Each pluriharmonic function
+on this collar has the form $ar+b$.
+\end{lemma}
+\begin{proof}
+Use $d^c r=-dr\circ J$ and translate $r$ so that $S\subset\{r=0\}$.
+On a neighborhood of $S$ take a smooth vector field $W$ with $dr(W)=1$.
+For sufficiently small $\epsilon>0$ its flow gives a product collar
+$N\simeq S\times(-\epsilon,\epsilon)$ on which $r$ is the interval
+coordinate. In particular every slice is compact and connected.
+The closed one-form $\beta=d^c r|_S$ has kernel $TS\cap JTS$ and is nowhere
+zero. Its periods form a subgroup $P\subset\R$. If $P=0$, a primitive of
+$\beta$ on $S$ has a critical point. If $P=\ell\Z$ for $\ell>0$, the
+periods of $d^cr$ on $N$ are also $\ell\Z$, since $N$ retracts onto $S$.
+Consequently the integral below, taken modulo $\ell\Z$, gives a
+single-valued holomorphic map
+\[
+ F(z)=
+ \exp\!\left(\frac{2\pi}{\ell}
+       \left(r(z)+i\int_{z_0}^z d^cr\right)\right)
+\]
+to the annulus $A=\{\exp(-2\pi\epsilon/\ell)<|\zeta|<
+\exp(2\pi\epsilon/\ell)\}$. Indeed, $r+i\int d^cr$ is a local
+holomorphic function and $dr$ never vanishes. On each slice $r=t$ the phase
+has nowhere vanishing differential $(2\pi/\ell)d^cr|_{T\{r=t\}}$, so its
+image is open and closed in the corresponding circle. Thus $F$ is a
+surjective submersion. For each compact $K\subset A$ there are numbers
+$-\epsilon<t_1\le t_2<\epsilon$ for which $F^{-1}(K)$ is closed in the
+compact product $S\times[t_1,t_2]$. Ehresmann's theorem applies to the
+proper submersion $F$. Take a disc $B\Subset A$ inside a trivializing
+neighborhood. The inverse image $F^{-1}(B)$ is diffeomorphic over $B$ to
+$B\times F^{-1}(\zeta_0)$ for $\zeta_0\in B$. A connected component
+of the compact fiber therefore determines an open and closed component of
+$F^{-1}(B)$. The restriction to that component is holomorphic, proper and
+surjective onto $B$, with connected compact fibers, contrary to (ii).
+
+It follows that $P$ is dense. On the universal cover of $S$ write the lift of
+$\beta$ as $dp$. A smooth vector field $V$ with $\beta(V)=1$ is complete on
+$S$. Its lifted flow identifies the universal cover with
+$p^{-1}(0)\times\R$, so the fibers of $p$ are connected. Deck transformations
+translate $p$ by precisely the periods in $P$. Thus the inverse image of the
+leaf through $p^{-1}(t)$ is the union of $p^{-1}(t+c)$ for $c\in P$.
+This union is dense since $p$ is open. The argument applies to every nearby
+slice. On such a slice a continuous psh function attains a maximum and hence is
+constant on the leaf through a maximum point. Density gives constancy on the
+slice. For a pluriharmonic function $v=g(r)$, the submersion $r$ makes $g$
+smooth and $\ddc v=g''(r)\,dr\wedge d^cr$. Hence $g$ is affine.
+\end{proof}
+
+\begin{proposition}\label{prop:dir}
+Assume \textup{(ii)}, and let $D\Subset X$ be a connected domain with smooth
+Levi-flat boundary. Then $\partial D$ has at most two connected components.
+If it has two, there is a unique pluriharmonic $u$ smooth up to the boundary
+with values $0$ and $1$ on the respective components, and $\PH(D)=\R+\R u$.
+\end{proposition}
+\begin{proof}
+Fix a smooth Hermitian form $\omega$ near $\overline D$. For assigned constants
+on the boundary components solve $L_\omega v=0$, where
+$L_\omega=\Lambda_\omega\ddc$. In holomorphic coordinates this operator is
+a positive constant multiple of $\sum g^{j\bar k}\partial_j\partial_{\bar k}$.
+It is uniformly elliptic on $\overline D$, with no zeroth-order term. The
+Dirichlet theorem and smooth boundary regularity give a unique smooth solution
+on $\overline D$. The real $(1,1)$-form $B=\ddc v$ has zero trace.
+In a unitary coframe diagonalizing $B$, its eigenvalues are $\mu,-\mu$.
+Thus $|B|_\omega^2=2\mu^2$ and
+\[
+                    B\wedge B=-|B|_\omega^2\,\frac{\omega^2}{2}.
+\]
+For a boundary component $S$ let $\iota:S\hookrightarrow\overline D$ denote
+inclusion. Choose a smooth defining function $r$ and put
+$\alpha=\iota^*d^cr$. Since $v|_S$ is constant, its full differential on
+$S$ is a smooth multiple $b\,dr$ of the conormal. Hence
+$\iota^*d^cv=b\alpha$ and $\iota^*\ddc v=d(b\alpha)$. In particular,
+\[
+        \iota^*(d^cv\wedge\ddc v)
+        =b\alpha\wedge d(b\alpha)=b^2\alpha\wedge d\alpha=0.
+\]
+The last equality is the Frobenius condition for $\ker\alpha=TS\cap JTS$.
+Since $dB=0$, Stokes' theorem now gives
+\[
+    \int_D |B|_\omega^2\,\frac{\omega^2}{2}
+      =-\int_D B\wedge B=-\int_{\partial D}d^cv\wedge B=0.
+\]
+Consequently $v$ is pluriharmonic. Weber obtained pluriharmonic functions
+with these boundary values on K\"ahler manifolds with compact boundary
+components admitting psh defining functions, under the uniform collar
+assumptions in \cite[condition $(*)$ and Proposition~3.2]{Weber11}.
+The boundary identity on a
+K\"ahler surface also occurs in \cite[Lemma~1.1]{Weber}. For Hermitian
+surfaces, Chen and Xiao used it on domains whose boundary has pluriharmonic
+defining functions \cite[Lemma~5.2]{CX}. Here the only boundary identity
+needed is $\alpha\wedge d\alpha=0$.
+
+Suppose now that the boundary has $m\ge2$ components. Choose one of them,
+$S_0$, and let $u$ have boundary values $0$ there and $1$ on the others.
+The strong maximum principle gives $0<u<1$ in $D$. By the Hopf lemma $du$ is
+nonzero on $S_0$. For all sufficiently small positive $t$ the levels $\{u=t\}$
+are compact connected hypersurfaces in an inner collar of $S_0$. Indeed $u$
+is a transverse coordinate there and is bounded below away from this collar.
+Every $v\in\PH(D)$ is affine in $u$ on an open subcollar by
+Lemma~\ref{lem:period}. Unique continuation gives the same affine formula
+throughout $D$. The $m$ Dirichlet solutions for the standard basis of
+$\R^m$ are linearly independent by their boundary values. Hence $m\le2$.
+The maximum principle gives uniqueness for the specified boundary values.
+\end{proof}
+
+\section{Construction on the ends}
+
+Choose connected domains $U_j$ as in (i) with
+$\overline U_j\subset U_{j+1}$ exhausting $X$. At each stage fill in the
+relatively compact components of $X\setminus\overline U_j$, taking the
+interior of the resulting closed set. There are finitely many complementary
+components, since each contains the exterior half of a collar on some boundary
+component. Filling preserves smoothness and Levi-flatness of the remaining
+boundary. In the induction we choose the next domain to contain the entire
+filled closure.
+
+Each component $A$ of $U_{j+1}\setminus\overline U_j$ has an inner and an
+outer boundary. For the first, join a point of $A$ to $U_j$ by a path in
+$U_{j+1}$. For the second, in the non-relatively-compact component of
+$X\setminus\overline U_j$ through that point, take a path leaving
+$\overline U_{j+1}$. Each boundary component of $U_j$ or $U_{j+1}$ is
+incident to a unique such $A$ by its connected collar. By
+Proposition~\ref{prop:dir} each $A$ has exactly one inner and one outer boundary.
+It follows that the boundary components of $U_j$ and $U_{j+1}$ are paired.
+Fix $j$. Inside $U_k\setminus\overline U_j$, for $k>j$, following the
+successive pairs gives one connected region for each component of
+$\partial U_j$. Indeed each component of $U_k\setminus\overline U_j$
+continues across its outer boundary into exactly one component of
+$U_{k+1}\setminus\overline U_k$. Regions issuing from distinct components cannot meet as $k$
+increases. Indeed, a path joining them in $X\setminus\overline U_j$ would
+have compact image in some $U_k$. Every such region reaches all the later
+boundaries and so escapes every compact set of $X$. The complementary
+components for consecutive $j$ therefore correspond bijectively, and the
+common number $m=\#\pi_0(\partial U_j)$ counts the ends. It is at least
+one by noncompactness and at most two by Proposition~\ref{prop:dir}.
+
+\subsection{The two-ended case}
+For each $j$ let $u_j$ be the function of Proposition~\ref{prop:dir} on
+$U_j$, choosing either order on the two boundary components. On $U_j$ the
+restriction of $u_{j+1}$ is $a_j u_j+b_j$. Its slope $a_j$ is nonzero:
+a constant restriction would make $u_{j+1}$ constant on $U_{j+1}$ by
+unique continuation. Begin with $h_1=u_1$. If $h_j=A_j u_j+B_j$, define
+\[
+         h_{j+1}=\frac{A_j}{a_j}(u_{j+1}-b_j)+B_j .
+\]
+Then $h_{j+1}|_{U_j}=h_j$, and all slopes $A_j$ are nonzero. This defines
+a pluriharmonic function $h$ on $X$. Each extension is unique, since two
+pluriharmonic functions agreeing on $U_j$ agree on $U_{j+1}$. On each
+$U_j$, $h$ is a nonconstant affine function of $u_j$ and takes two distinct
+constant boundary values $\ell_j<r_j$. Since $\overline U_j\subset U_{j+1}$,
+the strong maximum principle gives
+\[
+                \ell_{j+1}<\ell_j<r_j<r_{j+1}.
+\]
+Let $A$ be the component of $U_{j+1}\setminus\overline U_j$ adjacent to
+the boundary where $h=\ell_j$. Its outer boundary carries $\ell_{j+1}$.
+Indeed the outward normal derivative of $h$ on the $\ell_j$ boundary of
+$U_j$ is strictly negative by the Hopf lemma. If the outer boundary of
+$A$ carried $r_{j+1}$, the minimum principle on $A$ would give
+$h\ge\ell_j$ there, contradicting this derivative.
+
+Let $a=\lim\ell_j$ and $b=\lim r_j$ in the extended real line. Then
+$h(X)=(a,b)$, since $h(U_j)=(\ell_j,r_j)$. On each component of
+$U_{j+1}\setminus\overline U_j$,
+$h$ stays between its two boundary values. For any
+$[s,t]\Subset(a,b)$, choose $j$ with $\ell_j<s\le t<r_j$.
+For $k\ge j$ the values of $h$ on $U_{k+1}\setminus\overline U_k$
+are therefore at most $\ell_j$ or at least $r_j$. It follows that
+$h^{-1}([s,t])\subset\overline U_j$. This proves properness. A strictly
+convex real-analytic exhaustion of $(a,b)$ is given by $t^2$, with
+$(t-a)^{-1}$ added if $a$ is finite and $(b-t)^{-1}$ added if $b$ is finite.
+Composing with $h$ gives the asserted real-analytic psh exhaustion.
+
+\subsection{The one-ended case}
+For a global $v\in\PH(X)$ consider $U_{j+1}\setminus\overline U_j$.
+By Proposition~\ref{prop:dir}, $v$ is affine there in its
+Dirichlet solution, so by continuity $v$ is constant on $\partial U_j$. The
+maximum principle makes $v$ constant on $U_j$, whence on $X$.
+
+Put $U=U_1$. The domains $D_j=U_j\setminus\overline U_1$, $j\ge2$,
+are connected with two boundary components. Let $w_j$ take boundary values
+$0$ on $\partial U_1$ and $1$ on $\partial U_j$. On $D_2$,
+$w_j=c_jw_2+d_j$ by Proposition~\ref{prop:dir}. Continuity at the common
+inner boundary gives $d_j=0$, and positivity shows $c_j>0$. The functions
+$w_j/c_j$ agree on $D_2$, hence on every overlap by unique continuation.
+Their union $h$ is smooth up to $\partial U_1$, is zero there and has positive
+inward derivative into $D_2$. Its value on $\partial U_j$ is $b_j=1/c_j$.
+Thus $0<h<b_j$ on $D_j$, and $b_{j+1}>b_j$. On
+$U_{j+1}\setminus\overline U_j$ the boundary values give $b_j\le h\le b_{j+1}$.
+The image of $h$ is $(0,\lim b_j)$. For a compact interval $[s,t]$ in
+this image choose $j$ with $t<b_j$. Its inverse image lies in $D_j$
+and stays away from $\partial U_1$, where $h$ tends uniformly to zero.
+It is therefore compact.
+
+\subsection{Fibers and plurisubharmonic functions}
+In either construction let $t$ be a regular value of $h$. Its fiber lies
+between the two boundary components of one of the domains $D$ used above
+($U_j$ or $D_j$), on which the two constant values bracket $t$.
+The open set $D\cap\{h<t\}$ is connected. Every component must accumulate on
+the lower boundary, since otherwise $h$ would attain a minimum in its
+interior. A whole connected collar of the lower boundary lies in $\{h<t\}$.
+The boundary of this subdomain is the union of the lower boundary and
+$h^{-1}(t)$, and all components are smooth and Levi-flat.
+Proposition~\ref{prop:dir} gives connectedness of $h^{-1}(t)$.
+Its leaves are dense by Lemma~\ref{lem:period}.
+
+If the compact fiber over $t_0$ were disconnected, write it as a disjoint
+union of two nonempty compact sets and take disjoint open neighborhoods
+$V_1,V_2$ of them. If nearby fibers were to leave $V_1\cup V_2$, we could
+choose $x_n\notin V_1\cup V_2$ with $h(x_n)\to t_0$. Properness would give
+a subsequence converging to a point of the fiber outside $V_1\cup V_2$.
+Also, in each sufficiently small ball about any point of the fiber, $h$ takes
+values on both sides of $t_0$ by the strong maximum principle. Connectedness
+of the ball gives all intermediate values. Thus every sufficiently close
+fiber is contained in $V_1\cup V_2$ and meets both sets. Sard's theorem
+supplies a regular value among them, contradicting connectedness above.
+
+Let $v$ be psh on the domain of $h$ and suppose $v\not\equiv-\infty$.
+Put $m(t)=\max_{h=t}v$. This extended-real function is upper
+semicontinuous by properness of $h$. On each regular fiber the maximum
+principle makes $v$ equal to $m(t)$ on a dense leaf if $m(t)$ is finite.
+Upper semicontinuity extends the equality to the whole fiber. When $m(t)=-\infty$
+the equality is immediate.
+
+Fix any $t_0\in I$. The fiber contains a point where $dh\ne0$ even when $t_0$
+is a critical value. Indeed, write $h-h(p)=\Re f$ with $f(p)=0$ near a
+point $p$ of the fiber. On a complex line on which $f$ is nonconstant, a
+change of coordinate gives $f(z)=z^k$. The set $\Re z^k=0$ contains
+noncritical points arbitrarily close to $0$. Near a regular point of the
+fiber there are therefore holomorphic coordinates in which $h=t_0+\Re z_1$.
+The set of critical values has measure zero by Sard's theorem. Fubini's
+theorem gives
+\[
+                 v(z)=m(t_0+\Re z_1)\qquad\text{almost everywhere}
+\]
+on this coordinate polydisc. Since $v$ is locally integrable, so is $m$ on a
+real interval about $t_0$. The distributional inequality
+$\Delta_{z_1}v\ge0$ gives $m''\ge0$ there. In fact, in real coordinates
+$z_1=x+iy$, choose a nonnegative test function $\eta(x)$ and a nonnegative
+bump $\theta(y,z_2)$ of integral one, with their product supported in the
+coordinate polydisc. Integration in $y$ annihilates $\partial_y^2\theta$,
+and the almost-everywhere equality gives
+\[
+   0\le\langle\Delta_{z_1}v,\eta\theta\rangle
+       =\int m(t_0+x)\eta''(x)\,dx .
+\]
+Thus $m$ has a finite convex
+representative near $t_0$. These representatives agree on overlaps by
+continuity and give a convex function $\lambda$ on $I$.
+
+Off the analytic set $\{\partial h=0\}$ the same submersion coordinates give
+$v=\lambda\circ h$ almost everywhere: over a submersion chart the inverse
+image of the null exceptional set in the interval is null by Fubini.
+The coefficients of $\partial h$ in holomorphic coordinates are holomorphic,
+and their common zero set is proper since $h$ is nonconstant. Hence the
+critical set also has measure zero. A countable cover by such charts gives
+the equality almost everywhere on the whole domain.
+A convex function of a pluriharmonic function is psh, by the submean
+inequality on holomorphic discs. The two psh functions $v$ and $\lambda\circ h$
+agree almost everywhere. Each equals the limit of its means on Euclidean balls
+of radii decreasing to zero in local coordinates, by upper semicontinuity and
+the submean inequality. Their pointwise values therefore agree. Applying the assertion to both
+signs of a pluriharmonic function gives the last statement of
+Theorem~\ref{th:main}.
+
+\section{Normal surfaces and examples}
+
+\begin{corollary}\label{cor:normal}
+Let $Y$ be a connected noncompact normal complex surface with a psh exhaustion.
+Suppose $Y$ is not holomorphically convex. Then $Y$ has one or two ends.
+In the two-ended case it carries a proper pluriharmonic function onto an open
+interval, with connected fibers. In the one-ended case all global
+pluriharmonic functions are constant, and the same proper-map conclusion holds
+outside a relatively compact domain with smooth boundary in $Y_{\rm reg}$.
+On the domain of either map every psh function other than the constant $-\infty$
+factors through it by a finite convex function. At singular points we use
+the same definition of pluriharmonicity, namely a local real part of a
+holomorphic function. A psh function is upper semicontinuous, and its
+pullback to each holomorphic disc is subharmonic or identically $-\infty$.
+\end{corollary}
+\begin{proof}
+Choose a good resolution $\pi:X\to Y$ biholomorphic over $Y_{\rm reg}$.
+Normality gives $\pi_*\OO_X=\OO_Y$ and the fibers are compact and connected.
+Pulling back the psh exhaustion gives a psh exhaustion on $X$ by properness.
+For a compact set $K\subset Y$, let $\widehat K_Y$ be its holomorphic hull,
+the set of $y$ satisfying $|f(y)|\le\max_K |f|$ for every $f\in\OO(Y)$.
+Every global holomorphic function on $X$ comes from $Y$. Consequently
+\[
+  \widehat{\pi^{-1}(K)}_X=\pi^{-1}(\widehat K_Y).
+\]
+If $X$ were holomorphically convex, the hull on the left would be compact,
+as would its image $\widehat K_Y$, contrary to hypothesis for some $K$.
+Thus Corollary~\ref{cor:weak} applies on $X$. Ends are preserved:
+the inverse images of a compact exhaustion of $Y$ give a compact exhaustion
+of $X$, and the inverse image of each connected complementary region is
+connected. Indeed the restricted map is proper and closed, and its connected
+fibers rule out a separation of that inverse image.
+
+In the two-ended case the pluriharmonic $h$ on $X$ is constant on every
+exceptional fiber by the maximum principle on its irreducible curves.
+Moreover, near each such fiber, $h$ is the real part of the pullback of a
+holomorphic function downstairs \cite[Lemma~5.3]{CX}. To recall why the
+primitive descends, let $F$ be the reduced simple-normal-crossings
+exceptional fiber and $c=h|_F$. On small polydiscs meeting $F$ in a disc
+or in two crossing discs, write $h-c=\Re f_i$. The restriction of $f_i$
+to each of these discs is purely imaginary and constant. At a crossing the
+two constants agree. Subtract this imaginary constant so that $f_i$ vanishes
+on $F$. Differences on overlaps are locally constant and vanish near every
+point of $F$ in the overlap. After shrinking the polydiscs around $F$, the
+$f_i$ therefore glue near $F$. In detail, take relatively compact smaller
+polydiscs still covering $F$ and remove the closures of the finitely many
+mismatch sets on pairwise overlaps. Their closures avoid $F$ by the local
+constancy on the original, larger overlaps. Properness gives a neighborhood
+of the singular point whose entire inverse image is in this gluing
+neighborhood. The resulting holomorphic function descends by
+$\pi_*\OO_X=\OO_Y$. Adding back $c$ gives the required local real part.
+It follows that $h$ descends to a pluriharmonic function on $Y$. Its fibers are continuous images of
+the connected fibers upstairs, and its inverse images of compact subintervals
+are compact for the same reason.
+
+With one end the pullback of a global pluriharmonic function is constant.
+Take the exterior map of the preceding construction, with inner boundary
+value zero, and extend it continuously by zero on $\overline U$.
+Denote this extension by $H$ and write $I=(0,b)$. The set
+$K=\pi^{-1}(\pi(\overline U))$ is compact by properness, so
+$\max_K H<b$. Every exceptional fiber outside $K$ is contained in the domain
+of $h$ and has constant height by the maximum principle. The singularities
+of a normal surface form a discrete, countable set. Choose
+$\max_K H<t<b$ outside these countably many constant heights and outside
+the null set of critical values of $h$. Then $\{H<t\}$, $\{H=t\}$ and
+$\{H>t\}$ are unions of complete $\pi$-fibers. Indeed, a fiber meeting
+$\overline U$ is contained in $K\subset\{H<t\}$, and every other fiber has
+constant height. The middle level is contained in the biholomorphic locus.
+
+Put $D=\pi(\{H<t\})$. Since $\{H<t\}$ is a union of fibers, its image
+is the complement of $\pi(\{H\ge t\})$, which is closed by properness.
+Thus $D$ is open. The connected sublevel in the exterior meets a collar
+of $\overline U$, so adjoining $\overline U$ gives a connected set,
+whose image is $D$. Choose $j$ with $b_j>t$ as above. The closed set
+$\{H\le t\}$ is contained in $\overline U_j$ and hence is compact.
+Since $t$ is regular, both sides accumulate
+on every point of $\{H=t\}$, and $\pi$ is biholomorphic there. It follows
+that $\overline D=\pi(\{H\le t\})$ and $\partial D=\pi(\{H=t\})$ is smooth
+in $Y_{\rm reg}$. In particular
+\[
+        \pi^{-1}(Y\setminus\overline D)=\{H>t\}.
+\]
+The function on this exterior descends by the same local holomorphic
+primitive argument. It maps properly onto $(t,b)$, with the fibers already
+described. The preimage of $(t,b)$ under $h$ is connected: the restricted
+proper map is closed, has connected fibers and has connected image. For
+any psh function on $Y\setminus\overline D$ its pullback to this preimage
+is psh. The factorization argument on the open interval $(t,b)$ therefore
+gives the assertion downstairs. The same pullback argument on $X$ applies
+when $Y$ has two ends.
+\end{proof}
+
+\begin{example}
+Consider the flat-bundle model in \cite[Example~2.3]{MST}. Let $F$ be a
+nontorsion unitary flat line bundle on an elliptic curve $B$, and
+write $\|\cdot\|$ for its flat norm. On the total space a holomorphic function
+has a fiberwise Taylor expansion whose degree-$k$ coefficient is a section of
+$F^{-k}$. All positive-degree coefficients vanish, and the constant one is
+constant on $B$. Indeed, a nonzero section of a degree-zero bundle would have
+an effective divisor of degree zero and hence would trivialize that bundle.
+Thus the total space has only constant holomorphic functions.
+It is weakly complete by the exhaustion $\|v\|^2$. Its disc subbundles show that
+it has one end, with exterior pluriharmonic coordinate $\log\|v\|$.
+Extending this coordinate by $-\infty$ on the zero section gives a global
+psh function: in a unitary flat frame it is $\log|w|$. Thus a psh pole can
+indeed occur in the compact part of a one-ended surface.
+
+For $-\infty\le a<b\le+\infty$ consider instead the annulus bundle in
+$F\setminus B$ defined by $a<\log\|v\|<b$, where $B$ denotes the zero section.
+The same argument with Laurent coefficients applies to negative as well as
+positive indices. The function $\log\|v\|$ is a proper pluriharmonic
+surjection onto $(a,b)$, and there are two ends. Composition with a strictly
+convex exhaustion of this interval gives a smooth psh exhaustion. The
+holomorphic hull of a point is the whole annulus bundle, so
+Corollary~\ref{cor:weak} applies. Since $\log\|v\|$ is nonconstant, it and
+$1$ span the two-dimensional space of pluriharmonic functions. When both
+endpoints are finite every such function is bounded. This accounts for the
+target interval in the properness assertion.
+\end{example}
+
+\begin{example}
+Condition \textup{(ii)} can be tested on $X=C\times(\mathbf P^1\setminus
+\{0,1,\infty\})$, with $C$ a connected compact Riemann surface. In the
+second factor remove three small disjoint closed coordinate discs about the
+punctures. The products of the resulting bordered domains with $C$ exhaust
+$X$ as the radii decrease to zero. Their boundary components are smooth and
+Levi-flat, foliated by the compact curves $C\times\{z\}$. The surface has
+three ends, and projection gives the families of curves excluded by
+\textup{(ii)}.
+\end{example}
+
+\begin{thebibliography}{99}
+\bibitem{Brunella}
+M.~Brunella, \emph{On K\"ahler surfaces with semipositive Ricci curvature},
+Riv. Mat. Univ. Parma (N.S.) \textbf{1} (2010), 441--450.
+\bibitem{CX}
+Z.~Chen and B.~Xiao, \emph{Regularity of plurisubharmonic exhaustions and
+related problems}, preprint (2026), \href{https://arxiv.org/abs/2612.09791v1}{arXiv:2612.09791v1}.
+\bibitem{Grauert}
+H.~Grauert, \emph{Bemerkenswerte pseudokonvexe Mannigfaltigkeiten},
+Math. Z. \textbf{81} (1963), 377--391.
+\bibitem{Koike}
+T.~Koike, \emph{Holomorphic foliation associated with a semi-positive class
+of numerical dimension one}, J. Differential Geom. \textbf{127} (2024),
+1207--1243.
+\bibitem{MS}
+S.~Mongodi and Z.~S{\l}odkowski, \emph{Domains with a continuous exhaustion
+in weakly complete surfaces}, Math. Z. \textbf{296} (2020), 1011--1019.
+\bibitem{MST2}
+S.~Mongodi, Z.~S{\l}odkowski and G.~Tomassini,
+\emph{Some properties of Grauert type surfaces}, Internat. J. Math.
+\textbf{28} (2017), no.~8, 1750063, 16~pp.
+\bibitem{MST}
+S.~Mongodi, Z.~S{\l}odkowski and G.~Tomassini, \emph{Weakly complete
+complex surfaces}, Indiana Univ. Math. J. \textbf{67} (2018), 899--935.
+\bibitem{NR}
+T.~Napier and M.~Ramachandran, \emph{The Bochner--Hartogs dichotomy for
+bounded geometry hyperbolic K\"ahler manifolds}, Ann. Inst. Fourier
+(Grenoble) \textbf{66} (2016), 239--270.
+\bibitem{Nis}
+T.~Nishino, \emph{L'existence d'une fonction analytique sur une vari\'et\'e
+analytique complexe \`a deux dimensions}, Publ. Res. Inst. Math. Sci.
+\textbf{18} (1982), 387--419.
+\bibitem{Ohs}
+T.~Ohsawa, \emph{Weakly $1$-complete manifold and Levi problem},
+Publ. Res. Inst. Math. Sci. \textbf{17} (1981), 153--164.
+\bibitem{Ueda}
+T.~Ueda, \emph{On the neighborhood of a compact complex curve with
+topologically trivial normal bundle}, J. Math. Kyoto Univ. \textbf{22}
+(1982/83), 583--607.
+\bibitem{Vij}
+V.~V\^{\i}j\^{\i}itu, \emph{Holomorphic convexity and pseudoconvex surfaces},
+Ann. Sc. Norm. Super. Pisa Cl. Sci. (5) \textbf{23} (2022), 1659--1678.
+\bibitem{Weber11}
+B.~Weber, \href{https://arxiv.org/abs/1110.4571v2}{\emph{Topology of
+K\"ahler manifolds with weakly pseudoconvex boundary}}, arXiv:1110.4571
+(2011), revised 2018.
+\bibitem{Weber}
+B.~Weber, \emph{Pseudoconvex submanifolds in K\"ahler $4$-manifolds},
+Commun. Contemp. Math. \textbf{27} (2025), no.~3, 2450014.
+\end{thebibliography}
+\end{document}
+
