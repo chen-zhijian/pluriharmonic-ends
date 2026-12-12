@@ -172,6 +172,11 @@ For normal surfaces we use the descent of local
 pluriharmonic primitives in \cite[Lemma~5.3]{CX} to carry the coordinate
 through the singular points (Corollary~\ref{cor:normal}).
 
+For linear regular coverings of compact K\"ahler surfaces, Liu's theorem
+\cite[Theorem~A]{Liu} excludes the one-ended case of Corollary~\ref{cor:weak}.
+We show in Corollary~\ref{cor:linear} that every such covering admits a
+smooth psh exhaustion.
+
 \section{Compact levels and the Dirichlet problem}
 
 \begin{lemma}\label{lem:period}
@@ -574,6 +579,69 @@ three ends, and projection gives the families of curves excluded by
 \textup{(ii)}.
 \end{example}
 
+\section{Linear coverings of compact K\"ahler surfaces}
+
+Let $S$ be a connected compact K\"ahler surface and let $\widetilde S$ be
+its universal cover. A representation $\rho:\pi_1(S)\to{\rm GL}_N(\C)$
+defines a regular covering $Y=\widetilde S/\ker\rho$ of $S$ with deck group
+$G=\rho(\pi_1(S))$.
+
+\begin{corollary}\label{cor:linear}
+Every such $Y$ admits a smooth psh exhaustion. If $Y$ is not holomorphically
+convex, it has two ends and admits a proper pluriharmonic surjection
+$h:Y\to\R$ satisfying $h\circ T=h+1$ for a generator $T$ of an infinite
+cyclic subgroup of finite index in $G$.
+In particular, $h^2$ is a real-analytic psh exhaustion.
+All fibers of $h$ are connected, and the regular fibers are Levi-flat with
+dense Levi leaves. Every psh function on $Y$ other than the constant
+$-\infty$ is of the form $\lambda\circ h$ for a finite convex function
+$\lambda$ on $\R$.
+\end{corollary}
+\begin{proof}
+If $Y$ is holomorphically convex, its Remmert reduction $r:Y\to Z$ is
+proper. A smooth strictly psh exhaustion of the Stein space $Z$ therefore
+pulls back to a smooth psh exhaustion of $Y$.
+
+Suppose now that $Y$ is not holomorphically convex. Then $G$ is infinite,
+since otherwise $Y$ would be compact. By Liu
+\cite[Theorem~A and Corollary~4.5]{Liu}, $Y$ has two ends and $G$ contains
+an infinite cyclic subgroup $\langle T\rangle$ of finite index. Thus
+$S'=Y/\langle T\rangle$ is a finite \'etale cover of $S$, hence a compact
+K\"ahler surface. Write $q:Y\to S'$ for the cyclic covering.
+
+We use the harmonic form associated with $q$ as in \cite[Remark~18]{DP}.
+For the higher rank case see \cite[\S2.2, proof of Proposition~2.4]{LiuNil}.
+Fix $y_0\in Y$ and let $\chi:\pi_1(S',q(y_0))\to\Z$ be the character
+for which the lift of a loop $\gamma$ starting at $y_0$ ends at
+$T^{\chi(\gamma)}y_0$. Let $\alpha$ be the real harmonic one-form on
+$S'$ with periods $\chi$. Since these periods vanish on $q_*\pi_1(Y,y_0)$,
+the integral
+\[
+                     h(y)=\int_{y_0}^{y}q^*\alpha
+\]
+is independent of the path. By K\"ahler Hodge theory $\alpha$ is the real
+part of a closed holomorphic one-form. Thus $h$ is pluriharmonic.
+The difference $h\circ T-h$ has zero differential and takes the value
+one at $y_0$. Hence $h(Y)$ is an interval containing every integer.
+
+By compactness of $S'$ there is a compact $K\subset Y$ with
+$Y=\bigcup_{n\in\Z}T^n K$. If $T^n K$ meets $h^{-1}([-R,R])$, then
+$|n|\le R+\max_K|h|$.
+Thus $h$ is proper, and $h^2$ is a real-analytic psh exhaustion since
+$\ddc(h^2)=2\,dh\wedge d^ch\ge0$.
+
+We can now apply Corollary~\ref{cor:weak}. If $u:Y\to I$ is the coordinate
+of Theorem~\ref{th:main}, then $\PH(Y)=\R+\R u$. Thus $h=au+b$ with
+$a\ne0$. In particular $I=\R$, and $h$ and $u$ have the same fibers.
+If $v=\mu\circ u$ with $\mu$ convex, then $v=\lambda\circ h$ with
+$\lambda(t)=\mu((t-b)/a)$, which is again convex.
+\end{proof}
+
+In fact, the levels of $h$ remain connected on the universal cover.
+Otherwise Delzant and Py \cite[Proposition~14]{DP} give a proper
+holomorphic map from $Y$ onto a Riemann surface. The latter is noncompact
+by properness, hence Stein, which would make $Y$ holomorphically convex.
+
 \begin{thebibliography}{99}
 \bibitem{Brunella}
 M.~Brunella, \emph{On K\"ahler surfaces with semipositive Ricci curvature},
@@ -581,6 +649,9 @@ Riv. Mat. Univ. Parma (N.S.) \textbf{1} (2010), 441--450.
 \bibitem{CX}
 Z.~Chen and B.~Xiao, \emph{Regularity of plurisubharmonic exhaustions and
 related problems}, preprint (2026), \href{https://arxiv.org/abs/2612.09791v1}{arXiv:2612.09791v1}.
+\bibitem{DP}
+T.~Delzant and P.~Py, \emph{Cubulable K\"ahler groups},
+Geom. Topol. \textbf{23} (2019), 2125--2164.
 \bibitem{Grauert}
 H.~Grauert, \emph{Bemerkenswerte pseudokonvexe Mannigfaltigkeiten},
 Math. Z. \textbf{81} (1963), 377--391.
@@ -588,6 +659,14 @@ Math. Z. \textbf{81} (1963), 377--391.
 T.~Koike, \emph{Holomorphic foliation associated with a semi-positive class
 of numerical dimension one}, J. Differential Geom. \textbf{127} (2024),
 1207--1243.
+\bibitem{LiuNil}
+Y.~Liu, \emph{On the holomorphic convexity of nilpotent coverings over
+compact K\"ahler surfaces}, preprint (2024), revised 2026,
+\href{https://arxiv.org/abs/2411.15744v2}{arXiv:2411.15744v2}.
+\bibitem{Liu}
+Y.~Liu, \emph{On the holomorphic convexity of linear coverings over
+compact K\"ahler surfaces}, preprint (2026),
+\href{https://arxiv.org/abs/2612.17032v1}{arXiv:2612.17032v1}.
 \bibitem{MS}
 S.~Mongodi and Z.~S{\l}odkowski, \emph{Domains with a continuous exhaustion
 in weakly complete surfaces}, Math. Z. \textbf{296} (2020), 1011--1019.
